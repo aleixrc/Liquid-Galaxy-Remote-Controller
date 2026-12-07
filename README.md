@@ -1,5 +1,11 @@
 # Liquid Galaxy Remote Controller
 
+https://github.com/user-attachments/assets/7e63b362-05ef-4cd5-ba68-af89bc746d30
+
+## Videos
+* [Task 1: Virtual Liquid Galaxy rig (3 VMs) controlled from a Pixel emulator](https://www.youtube.com/watch?v=JOrnLsv2z2k)
+* [Task 2: Flutter app code walkthrough and demo](https://www.youtube.com/watch?v=ocwoXGWmU-0)
+
 This repository contains the source code for a Flutter-based mobile application designed to interface with and remotely control a Liquid Galaxy distributed display system. 
 
 ## Project Description
